@@ -37,9 +37,38 @@
 
 
 
-def addition(a,b):
-    c=a+b
-    print(c)
-a=int(input("enter a first value"))
-b=int(input("enter a second value"))
-addition(a,b)
+# def addition(a,b):
+#     c=a+b
+#     print(c)
+# a=int(input("enter a first value"))
+# b=int(input("enter a second value"))
+# addition(a,b)
+
+
+
+
+# uppercase = lambda text: text.upper()
+# print(uppercase("helleoo"))
+
+
+
+# words = ["apple", "kiwi", "banana", "fig"]
+# check = sorted(words, key=lambda word: len(word))
+# print(check)
+
+
+
+# words = ["apple", "kiwi", "banana", "fig"]
+
+# check = sorted(
+#     words,
+#     key=lambda word: len(word),
+#     reverse=False
+# )
+
+# print(check)
+
+
+numbers = [23, 15, 42, 31, 18]
+result = sorted(numbers, key=lambda n: n % 20)
+print(result)

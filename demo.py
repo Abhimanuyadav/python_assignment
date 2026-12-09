@@ -401,9 +401,35 @@
 
 
 
-def outer():
-    list="hi"
-    def inner():
-        print(list("hello"))
-    inner()
-outer()
+# def outer():
+#     list="hi"
+#     def inner():
+#         print(list("hello"))
+#     inner()
+# outer()
+
+
+
+# import math
+
+# print(math.sqrt(100))
+# print(math.pow(2, 3))
+# print(math.factorial(5))
+# print(math.ceil(0.9))
+# print(math.floor(7.9))
+
+
+
+# import statistics
+
+# marks = [70, 80, 89, 90, 90, 100]
+
+# print(statistics.mean(marks))
+# print(statistics.median(marks))
+
+
+# import datetime
+
+# today = datetime.date.today()
+
+# print(today)
